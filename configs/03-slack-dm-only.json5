@@ -1,0 +1,13 @@
+// Slack in Socket Mode (outbound WebSocket only), DMs only, one allowlisted member.
+// Store the tokens with: openclaw secrets store set SLACK_BRIEF_BOT_TOKEN --kind secret
+//                        openclaw secrets store set SLACK_BRIEF_APP_TOKEN --kind secret
+{
+  channels: { slack: {
+    mode: "socket", dmPolicy: "allowlist", allowFrom: ["<your-slack-member-id>"],
+    groupPolicy: "disabled", dm: { groupEnabled: false },
+    accounts: { brief: {
+      appToken: { source: "store", provider: "default", id: "SLACK_BRIEF_APP_TOKEN" },
+      botToken: { source: "store", provider: "default", id: "SLACK_BRIEF_BOT_TOKEN" },
+    } },
+  } },
+}

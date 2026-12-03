@@ -1,0 +1,11 @@
+// Messaging-only agent: no shell, no file, no web tools, Code Mode off.
+// Tested on OpenClaw 2026.10.7. Check the tool list in a FRESH session after every change.
+{
+  agents: { defaults: { model: { primary: "google-vertex/gemini-3.1-flash-lite" } } },
+  tools: {
+    profile: "messaging",
+    deny: ["group:runtime", "group:fs", "group:web", "group:ui", "group:nodes",
+           "group:automation", "sessions_spawn", "subagents"],
+    codeMode: { enabled: false },
+  },
+}

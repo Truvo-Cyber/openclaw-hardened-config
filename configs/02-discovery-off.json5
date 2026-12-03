@@ -1,0 +1,5 @@
+// Stop the gateway from advertising itself on the local network (Bonjour / mDNS).
+{
+  plugins: { entries: { bonjour: { enabled: false } } },
+  discovery: { mdns: { mode: "off" } },
+}
