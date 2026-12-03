@@ -8,7 +8,7 @@ Maintained by [Truvo Cyber](https://truvocyber.com). Not affiliated with the Ope
 ## What a default install allows, in three commands
 
 ```bash
-git clone <this repo> && cd openclaw-hardened-config
+git clone https://github.com/Truvo-Cyber/openclaw-hardened-config && cd openclaw-hardened-config
 scripts/check-default-install.sh /path/to/openclaw
 ```
 
