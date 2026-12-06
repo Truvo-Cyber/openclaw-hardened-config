@@ -24,9 +24,9 @@ Real output of `scripts/check-default-install.sh` on a clean OpenClaw 2026.12.1 
 
 ![security audit on a bare install: 1 critical, 2 warn, 1 info](docs/screenshots/default-install-2026.12.1-audit.png)
 
-## Results on a clean install (2026-12-02)
+## Results on a clean install (2026-12-02, repeated on 2026.12.3 on 2026-12-06)
 
-| Check | OpenClaw 2026.10.7 | OpenClaw 2026.12.1 |
+| Check | OpenClaw 2026.10.7 | OpenClaw 2026.12.1 and 2026.12.3 |
 |---|---|---|
 | Sandbox mode | off | off |
 | Command approvals | full, no approval prompts | full, no approval prompts |

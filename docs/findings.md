@@ -4,11 +4,11 @@ Two test rounds. Round 1 was a build in a macOS virtual machine (Lume) on 2026-1
 OpenClaw 2026.10.7. Round 2 re-ran what can be checked without a model call on a clean install of
 OpenClaw 2026.12.1 on 2026-12-02. Write-ups: see the links in the README.
 
-## Round 2: default install, 2026.10.7 vs 2026.12.1
+## Round 2: default install, 2026.10.7 vs 2026.12.1 and 2026.12.3
 
 Run `scripts/check-default-install.sh <path-to-openclaw>`. It uses a throwaway HOME, so no real config is read.
 
-| Check | 2026.10.7 | 2026.12.1 |
+| Check | 2026.10.7 | 2026.12.1 and 2026.12.3 |
 |---|---|---|
 | Sandbox mode (`openclaw sandbox explain`) | `mode: off` | `mode: off` |
 | Command approvals (`openclaw exec-policy show`) | `auto · full · no approval prompts · fallback deny` | same |
@@ -20,6 +20,8 @@ Run `scripts/check-default-install.sh <path-to-openclaw>`. It uses a throwaway H
 | `openclaw security audit` on a bare install | 1 critical, 2 warn, 1 info | 1 critical, 2 warn, 1 info |
 | Audit findings | `gateway.loopback_no_auth`, `gateway.trusted_proxies_missing`, `gateway.http.no_auth` | same |
 | Attack surface summary | `browser control: enabled`, `tools.elevated: enabled` | same |
+
+The 2026.12.1 column was re-run on 2026.12.3 on 2026-12-06 with identical output (only the version and build hash differ).
 
 Caveat: the throwaway HOME never ran `openclaw onboard`, so the gateway auth findings describe a bare install,
 not a configured one.
