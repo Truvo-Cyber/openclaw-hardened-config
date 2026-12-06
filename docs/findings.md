@@ -41,8 +41,8 @@ not a configured one.
 
 ## Round 1 findings (2026.10.7, October 2026)
 
-1. A bare test run gave the model an `exec` tool and about 40 other tools reachable through it.
-2. With shell tools denied, the model still saw Code Mode's own `exec` tool, which runs JavaScript and is not the shell tool.
+1. A bare test run showed the model an `exec` tool and about 40 other tools. We did not record a model running a shell command. On a clean install, `exec` and `process` are allowed by default with approvals full and no prompts (see the round 2 table).
+2. With shell tools denied, the model still saw Code Mode's own `exec` tool, which runs JavaScript and is separate from the shell tool.
    The docs call Node Code Mode trusted host execution, so we set `tools.codeMode.enabled: false` and confirmed in a fresh
    session (`--session-id`) that the agent had messaging and session tools only.
 3. The gateway advertised itself on the LAN over Bonjour until `discovery.mdns.mode: off`.
