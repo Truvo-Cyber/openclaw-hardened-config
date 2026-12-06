@@ -16,6 +16,14 @@ The script runs the OpenClaw CLI with a throwaway HOME, so no existing config or
 model call. It prints the version, the sandbox mode, the command-approval policy, the Code Mode and discovery
 settings, and the output of `openclaw security audit`.
 
+## What the output looks like
+
+Real output of `scripts/check-default-install.sh` on a clean OpenClaw 2026.12.1 install (2026-12-02). Highlighted lines are the ones that matter.
+
+![Sandbox mode off, exec allowed, command approvals full with no prompts](docs/screenshots/default-install-2026.12.1-sandbox-exec.png)
+
+![security audit on a bare install: 1 critical, 2 warn, 1 info](docs/screenshots/default-install-2026.12.1-audit.png)
+
 ## Results on a clean install (2026-12-02)
 
 | Check | OpenClaw 2026.10.7 | OpenClaw 2026.12.1 |
